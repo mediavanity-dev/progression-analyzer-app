@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-itunes-app" content="app-id=6844200641">
+  <title>How to find the key of a chord progression</title>
+  <meta name="description" content="Find the key of any chord progression by hand: collect the notes, match them to a scale, find the home chord, then explain the chords that don't fit. Worked examples with Roman numerals.">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="./"><img src="assets/icon.png" alt="">Chord Progression Analyzer</a>
+      <nav><a href="./">Support</a><a href="find-key-of-chord-progression.html" aria-current="page">Find the key</a><a href="privacy.html">Privacy</a></nav>
+    </div>
+  </div>
+  <main class="wrap">
+    <h1>How to find the key of a chord progression</h1>
+    <p class="lead">You have the chords of a song and want to know its key, to solo over it, transpose it or understand why it works. Here's the method by hand, in four steps, with worked examples.</p>
+
+    <h2>1. Collect the notes</h2>
+    <p>Spell out every chord and list the different notes they use. Take <b>G – D – Em – C</b>:</p>
+    <ul>
+      <li>G = G B D</li>
+      <li>D = D F♯ A</li>
+      <li>Em = E G B</li>
+      <li>C = C E G</li>
+    </ul>
+    <p>Together that's seven notes: G A B C D E F♯.</p>
+
+    <h2>2. Find the scale that holds them</h2>
+    <p>Look for the major scale that contains all those notes. G A B C D E F♯ is exactly the <b>G major</b> scale (one sharp). But every major scale also belongs to a minor key with the same notes, its <b>relative minor</b>, which starts on the 6th note: here <b>E minor</b>. The notes alone can't tell those two apart. The next step can.</p>
+
+    <h2>3. Find the home chord</h2>
+    <p>The key is named after the chord that sounds like home. Clues, roughly in order of strength:</p>
+    <ul>
+      <li><b>Dominant to tonic.</b> A major or 7th chord that moves to the chord a 5th below it (D to G, E7 to Am) is the strongest pull in tonal music. The chord it lands on is usually home.</li>
+      <li><b>Where it ends.</b> Songs and sections usually end on the home chord.</li>
+      <li><b>Where it starts.</b> Many songs start on it too, though less reliably.</li>
+      <li><b>Your ear.</b> Play the progression and stop. Which chord would make it sound finished?</li>
+    </ul>
+    <p>In G – D – Em – C, ending on G after D makes <b>G major</b> the usual reading. If the same chords kept coming home to Em, it would be <b>E minor</b>.</p>
+    <p>Once you know the key, number each chord by its scale step. Capitals for major chords, lower case for minor: in G major, G – D – Em – C is <b>I – V – vi – IV</b>.</p>
+
+    <h2>4. Explain the chords that don't fit</h2>
+    <p>Many progressions have a chord or two with a note outside the scale. These are the common reasons:</p>
+    <ul>
+      <li><b>A major V in a minor key.</b> In A minor (A B C D E F G), an <b>E</b> or <b>E7</b> chord has a G♯. Minor keys often raise their 7th note so the V chord pulls home harder. So Am – Dm – E7 – Am is in A minor, not "outside" anything.</li>
+      <li><b>Secondary dominants.</b> In C major, <b>C – A7 – Dm – G7 – C</b>: A7 has a C♯, which isn't in C major. It's the dominant of Dm, pointing at the next chord (V7 of ii).</li>
+      <li><b>Borrowed chords.</b> In C major, <b>F – Fm – C</b>: Fm has an A♭, borrowed from C minor (iv in a major key).</li>
+      <li><b>A mode.</b> <b>G – F – C – G</b> uses F natural, so it isn't G major; but if G sounds like home, it's <b>G Mixolydian</b> (the notes of C major, coming home to G). This is common in rock and folk.</li>
+      <li><b>A key change.</b> If several chords in a row fit a different key, the song may have modulated. Look for a chord that belongs to both keys where it changes (a pivot chord).</li>
+    </ul>
+
+    <h2>Why there's often more than one answer</h2>
+    <p>Short progressions are often truly ambiguous. <b>Am – C</b> is either A minor or C major, and only the melody, the bass or where the song settles decides it. <b>Gm7 – C7</b> is ii – V in F major, or i – IV in G Dorian. Both readings are correct; they describe different songs.</p>
+
+    <h2>The quicker way, on your phone</h2>
+    <p><b>Chord Progression Analyzer</b> does this for you. Type the chords (or pick them, or enter the notes of a voicing you can't name) and it lists every key the progression could be in, from the best fit down: one key, one key with outside chords, or a modulation. Each chord gets its Roman numeral, and every outside chord is named and explained. If two keys fit exactly as well, it says so and asks which note sounds like home. It ranks readings by your chords alone, never by how common a key or mode is.</p>
+    <p>It's free on iPhone and iPad, with no account and no ads, and nothing leaves your device.</p>
+    <p class="store-badge" style="margin:1.25rem 0"><a href="https://apps.apple.com/app/id6844200641"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="54" style="height:54px;width:auto"></a></p>
+    <p>Have a melody but no chords yet? See <a href="https://mediavanity-dev.github.io/alchemy-app/find-key-of-hummed-song.html">how to find the key of a song you hummed</a>.</p>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Mediavanity</span>
+      <nav><a href="./">Support</a><a href="privacy.html">Privacy</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
